@@ -1318,3 +1318,16 @@ export function handleDemoApiRequest(args: any): { data: any } {
     },
   };
 }
+
+// IDs used to pre-render dynamic routes for the static export (next.config.js `output: "export"`)
+const ids = (items: { _id: string }[]) => items.map((i) => i._id);
+export const demoStaticIds = {
+  jobCategories: ids(demoJobCategories),
+  jobs: ids(demoJobs),
+  partnerCompanies: ids(demoPartnerCompanies),
+  tourCategories: ids(demoTourCategories),
+  tours: ids(demoTours),
+  blogCategories: ids(demoBlogCategories),
+  blogs: ids(demoBlogs),
+  policySlugs: policyMockData.map((p) => p.slug),
+};

@@ -7,6 +7,9 @@
 
 module.exports = {
   reactStrictMode: true,
+  // Static export: `npm run build` writes a plain HTML site to `out/` (drag-and-drop deployable)
+  output: "export",
+  trailingSlash: true,
   images: {
     unoptimized: true,
     remotePatterns: [

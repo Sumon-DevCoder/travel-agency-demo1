@@ -1,5 +1,5 @@
 import BlogDetail from "@/components/Blog/BlogDetail";
-import { demoBlogs } from "@/data/demoApiHandler";
+import { demoBlogs, demoStaticIds } from "@/data/demoApiHandler";
 import { Blog as BlogType } from "@/types/blog";
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -66,8 +66,6 @@ const Page = async ({ params }: { params: Promise<{ slug: string }> }) => {
 
 export default Page;
 
-// export async function generateStaticParams() {
-//   return blogs.map((blog) => ({
-//     slug: blog.slug,
-//   }));
-// }
+export function generateStaticParams() {
+  return demoStaticIds.blogs.map((slug) => ({ slug }));
+}

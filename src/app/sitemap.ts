@@ -119,6 +119,8 @@ async function getBlogs(): Promise<Blog[]> {
   }
 }
 
+export const dynamic = "force-static";
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = getBaseUrl();
 
