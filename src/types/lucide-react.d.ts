@@ -1,0 +1,102 @@
+declare module 'lucide-react' {
+  import { FC, SVGProps } from 'react';
+  
+  export interface IconProps extends SVGProps<SVGSVGElement> {
+    size?: string | number;
+    color?: string;
+    strokeWidth?: string | number;
+  }
+  
+  export type LucideIcon = FC<IconProps>;
+  
+  // Export commonly used icon components
+  export const ArrowLeft: LucideIcon;
+  export const List: LucideIcon;
+  export const Edit: LucideIcon;
+  export const ImageIcon: LucideIcon;
+  export const Loader2: LucideIcon;
+  export const Plus: LucideIcon;
+  export const Trash2: LucideIcon;
+  export const ArrowRight: LucideIcon;
+  export const ChevronLeft: LucideIcon;
+  export const ChevronRight: LucideIcon;
+  export const Download: LucideIcon;
+  export const Mail: LucideIcon;
+  export const Phone: LucideIcon;
+  export const Star: LucideIcon;
+  export const Users: LucideIcon;
+  export const Eye: LucideIcon;
+  export const Globe: LucideIcon;
+  export const GripVertical: LucideIcon;
+  export const Shield: LucideIcon;
+  export const Award: LucideIcon;
+  export const Clock: LucideIcon;
+  export const Filter: LucideIcon;
+  export const Search: LucideIcon;
+  export const Calendar: LucideIcon;
+  export const Tag: LucideIcon;
+  export const EyeOff: LucideIcon;
+  export const MapPin: LucideIcon;
+  export const X: LucideIcon;
+  export const FileText: LucideIcon;
+  export const MoreVertical: LucideIcon;
+  export const AlertCircle: LucideIcon;
+  export const CheckCircle: LucideIcon;
+  export const Save: LucideIcon;
+  export const Plane: LucideIcon;
+  export const Home: LucideIcon;
+  export const Image: LucideIcon;
+  export const XCircle: LucideIcon;
+  export const ChevronDown: LucideIcon;
+  export const ChevronUp: LucideIcon;
+  export const Lock: LucideIcon;
+  export const Menu: LucideIcon;
+  export const ArrowUp: LucideIcon;
+  export const MessageSquare: LucideIcon;
+  export const Upload: LucideIcon;
+  export const Facebook: LucideIcon;
+  export const Youtube: LucideIcon;
+  export const RefreshCw: LucideIcon;
+  export const XIcon: LucideIcon;
+  export const ArrowRightLeft: LucideIcon;
+  export const FolderOpen: LucideIcon;
+  export const AlertTriangle: LucideIcon;
+  export const CalendarIcon: LucideIcon;
+  export const Check: LucideIcon;
+  export const CheckIcon: LucideIcon;
+  export const ChevronRightIcon: LucideIcon;
+  export const CircleIcon: LucideIcon;
+  export const CloudUpload: LucideIcon;
+  export const MoreHorizontal: LucideIcon;
+  export const Package: LucideIcon;
+  export const TrendingUp: LucideIcon;
+  export const User: LucideIcon;
+  export const Camera: LucideIcon;
+  export const Expand: LucideIcon;
+  export const LayoutDashboard: LucideIcon;
+  export const DollarSign: LucideIcon;
+  export const Minus: LucideIcon;
+  export const RotateCcw: LucideIcon;
+  export const Settings: LucideIcon;
+  export const Ship: LucideIcon;
+  export const ClipboardList: LucideIcon;
+  export const UserCheck: LucideIcon;
+  export const Building2: LucideIcon;
+  export const HelpCircle: LucideIcon;
+  export const CreditCard: LucideIcon;
+  export const MessageCircle: LucideIcon;
+  export const Crown: LucideIcon;
+  export const ShieldCheck: LucideIcon;
+  export const UserX: LucideIcon;
+  export const UserPlus: LucideIcon;
+  export const ExternalLink: LucideIcon;
+  export const Instagram: LucideIcon;
+  export const Linkedin: LucideIcon;
+  export const Send: LucideIcon;
+  export const Twitter: LucideIcon;
+  export const Grid3X3: LucideIcon;
+  export const Heart: LucideIcon;
+  export const Share2: LucideIcon;
+  export const CheckSquare: LucideIcon;
+}
+

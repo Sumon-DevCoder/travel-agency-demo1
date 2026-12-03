@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#f1f5f9"/>
+  <g fill="#94a3b8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">
+    <rect x="160" y="100" width="80" height="60" rx="8" fill="none" stroke="#94a3b8" stroke-width="3"/>
+    <circle cx="182" cy="120" r="7"/>
+    <path d="M168 152 l20 -20 l14 14 l12 -12 l18 18 z"/>
+    <text x="200" y="192" font-size="14" font-weight="600">GrowX Travel</text>
+  </g>
+</svg>
